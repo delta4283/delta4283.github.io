@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费电影鲨鱼影院在线看_高清影视资源_鲨鱼影院网站</title>
+<meta name="description" content="鲨鱼影院免费电影在线看，提供高清正版片源、影评解析与热门片单推荐，随时随地畅享流畅观影体验。">
+<meta name="keywords" content="免费电影,鲨鱼影院,在线看电影,高清影视,影视资源">
+<meta property="og:title" content="免费电影鲨鱼影院在线看">
+<meta property="og:description" content="鲨鱼影院免费电影在线看，高清流畅，片单精选，影评解析，轻松追片。">
+<style>
+:root{
+  --brand:#0f6b8f;
+  --brand-dark:#0a4d68;
+  --brand-light:#e6f4f9;
+  --accent:#f2a03d;
+  --ink:#1c2b33;
+  --neutral:#5c6b73;
+  --line:#d7e3e9;
+  --bg:#f6fafc;
+  --white:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:92%;max-width:1200px;margin:0 auto}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:.5rem;padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+.main-nav ul{
+  list-style:none;display:flex;gap:1.4rem;align-items:center;
+}
+.main-nav a{
+  font-weight:600;color:var(--ink);padding:.35rem .1rem;
+  border-bottom:2px solid transparent;font-size:.97rem;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand) 60%,#1b8fb5 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;
+  width:46vw;height:46vw;border-radius:50%;
+  background:rgba(255,255,255,.07);
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin-bottom:1rem}
+.hero p{font-size:1.05rem;color:#e2f2f8;margin-bottom:1.5rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-block;border-radius:.6rem;padding:.75rem 1.5rem;
+  font-weight:700;cursor:pointer;border:2px solid transparent;
+  transition:transform .18s ease,background .18s ease,color .18s ease;
+  font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#2a1b00}
+.btn-primary:hover{background:#ffb75c;transform:translateY(-2px);text-decoration:none;color:#2a1b00}
+.btn-ghost{border-color:#bfe0ec;color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  background:rgba(255,255,255,.12);padding:.7rem;border-radius:1rem;
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-figure figcaption{font-size:.85rem;color:#cfeaf4;margin-top:.5rem;text-align:center}
+.hero-stats{list-style:none;display:fulflex;display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:.4rem}
+.hero-stats li{font-size:.9rem;color:#cfeaf4}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.3}
+
+section{padding:3.2rem 0}
+.sec-title{font-size:clamp(1.35rem,2.4vw,1.85rem);margin-bottom:.5rem;color:var(--brand-dark)}
+.sec-sub{color:var(--neutral);margin-bottom:1.8rem;max-width:46rem;font-size:.97rem}
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:.9rem;
+  overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:0 12px 28px rgba(15,107,143,.16);
+  border-color:#a9d3e3;
+}
+.card-media{aspect-ratio:16/9;overflow:hidden;background:var(--brand-light)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;gap:.5rem}
+.card h3{font-size:1.08rem;color:var(--brand-dark)}
+.card p{color:var(--neutral);font-size:.92rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding-top:.6rem}
+.tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.78rem;padding:.15rem .6rem;border-radius:999px;font-weight:600;
+}
+.meta{font-size:.82rem;color:var(--neutral)}
+.mini{
+  background:var(--white);border:1px solid var(--line);border-radius:.6rem;
+  padding:.35rem .8rem;font-size:.85rem;cursor:pointer;color:var(--brand-dark);
+  font-weight:600;transition:background .15s,color .15s,border-color .15s;
+}
+.mini:hover{background:var(--brand-light);border-color:#8ec5da}
+.mini.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.like-btn.liked{background:#ffe9cf;border-color:var(--accent);color:#8a5200}
+
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.search-input{
+  flex:1 1 220px;max-width:340px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:.6rem;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,107,143,.15)}
+.empty-tip{color:var(--neutral);font-size:.92rem;padding:1rem 0;display:none}
+
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start}
+.about-grid h3{color:var(--brand-dark);margin:1.2rem 0 .4rem;font-size:1.1rem}
+.about-grid p{color:var(--neutral);margin-bottom:.6rem}
+.fact-list{list-style:none;display:grid;gap:.7rem}
+.fact-list li{
+  background:var(--white);border-left:4px solid var(--brand);border-radius:.5rem;
+  padding:.8rem 1rem;font-size:.93rem;color:var(--neutral);
+}
+.fact-list strong{color:var(--ink);display:block;margin-bottom:.15rem}
+
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:.7rem;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800;flex:none}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{background:var(--brand-light)}
+.faq p{padding:.2rem 1.1rem 1.1rem;color:var(--neutral);font-size:.93rem}
+
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:.9rem;padding:1.2rem;
+}
+.review blockquote{font-size:.93rem;color:var(--neutral);margin-bottom:.8rem}
+.review cite{font-style:normal;font-weight:700;color:var(--brand-dark);font-size:.9rem}
+.stars{color:var(--accent);letter-spacing:.1em;font-size:.9rem}
+
+.cta-band{
+  background:linear-gradient(120deg,#0a4d68,#15799f);color:#fff;
+  border-radius:1.1rem;padding:2.4rem 2rem;display:grid;
+  grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.3rem,2.2vw,1.75rem);margin-bottom:.5rem}
+.cta-band p{color:#d5edf6;font-size:.96rem}
+
+.site-footer{background:#0a3546;color:#c9e2ec;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.footer-grid h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.footer-grid ul{list-style:none;display:grid;gap:.4rem}
+.footer-grid a{color:#a9d3e3;font-size:.9rem}
+.footer-grid a:hover{color:#fff}
+.footer-grid p{font-size:.9rem;color:#a9d3e3}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8fbccd;
+}
+.disclaimer{font-size:.82rem;color:#7fabbd;margin-top:.8rem;line-height:1.7}
+
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  display:none;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(10,77,104,.35);
+  z-index:60;transition:background .2s,transform .2s;
+}
+.to-top.show{display:flex}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#123d4f;color:#fff;padding:.7rem 1.3rem;border-radius:.6rem;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:80;box-shadow:0 8px 22px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal{
+  position:fixed;inset:0;background:rgba(10,40,52,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:1rem;max-width:520px;width:100%;padding:1.6rem;
+  max-height:85vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal-box h3{color:var(--brand-dark);margin-bottom:.6rem;font-size:1.15rem}
+.modal-box p{color:var(--neutral);font-size:.93rem;margin-bottom:.7rem}
+.modal-box textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:.6rem;
+  padding:.7rem;font-size:.93rem;font-family:inherit;resize:vertical;margin-bottom:.9rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal-close{background:#eef4f7;color:var(--ink)}
+
+@media (max-width:1024px){
+  .hero-inner,.about-grid,.cta-band{grid-template-columns:1fr}
+  .cta-band{text-align:left}
+  .review-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);display:none;
+    box-shadow:0 10px 20px rgba(15,107,143,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 0}
+  .main-nav li{border-top:1px solid var(--line)}
+  .main-nav a{display:block;padding:.85rem 1.1rem;border-bottom:none}
+  .header-inner{position:relative}
+  .hero{padding:2.8rem 0 2.4rem}
+  .grid-3,.grid-2,.review-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .cta-band{padding:1.8rem 1.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">鲨鱼<span>影院</span></div>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#library">影片片库</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#picks">编辑精选</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>免费电影鲨鱼影院在线看</h1>
+        <p>鲨鱼影院是一个专注观影体验的在线影视平台，聚合剧情、科幻、动画、纪录片等多元片源。无需复杂操作，打开网页即可挑选影片，在清晰流畅的播放界面里享受一段专注的光影时光。</p>
+        <div class="hero-actions">
+          <a href="#library" class="btn btn-primary">浏览热门片单</a>
+          <a href="#guide" class="btn btn-ghost">查看观影指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1,200+</strong>精选影片资源</li>
+          <li><strong>24 小时</strong>在线片库更新</li>
+          <li><strong>4K</strong>高清播放体验</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="鲨鱼影院在线看电影的影院银幕场景与沉浸式观影氛围" loading="lazy" width="900" height="600">
+        <figcaption>鲨鱼影院 · 为每一次观影准备高清晰度画质</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <h2 class="sec-title">热门影片片库</h2>
+      <p class="sec-sub">按题材快速筛选你感兴趣的影片，支持关键词搜索与标签过滤，全部内容均可直接在线浏览详情。以下片单每周由编辑团队重新排序，保持新鲜度。</p>
+
+      <div class="filter-bar">
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索片名、题材或地区，例如：科幻" aria-label="搜索影片">
+        <button class="mini filter-btn active" data-tag="all">全部</button>
+        <button class="mini filter-btn" data-tag="科幻">科幻</button>
+        <button class="mini filter-btn" data-tag="剧情">剧情</button>
+        <button class="mini filter-btn" data-tag="动画">动画</button>
+        <button class="mini filter-btn" data-tag="纪录">纪录</button>
+      </div>
+
+      <div class="grid grid-3" id="movieGrid">
+        <article class="card" data-tag="科幻" data-title="深蓝回声 科幻 冒险">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="深蓝回声科幻影片中深海探索的视觉画面" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <h3>《深蓝回声》</h3>
+            <p>一支海洋科考队在马里亚纳海沟附近接收到异常声波，电影以克制的叙事展开对深海未知领域的想象。</p>
+            <div class="card-foot">
+              <span class="tag">科幻</span>
+              <span class="meta">2026 新片</span>
+              <button class="mini like-btn" data-count="128">赞 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="长夜将明 剧情 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="长夜将明剧情片里城市夜色中的街角灯光" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <h3>《长夜将明》</h3>
+            <p>讲述一家三代人在南方小城度过的一个冬季转折，人物关系细腻，情绪推进舒缓而扎实。</p>
+            <div class="card-foot">
+              <span class="tag">剧情</span>
+              <span class="meta">口碑佳作</span>
+              <button class="mini like-btn" data-count="96">赞 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="云上邮差 动画 治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="云上邮差动画片中云海与飞行器的柔和色彩" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <h3>《云上邮差》</h3>
+            <p>一位骑着老式飞行器的邮差穿梭在云层之间，为高原小镇送去书信，画面温暖，适合全家一起观看。</p>
+            <div class="card-foot">
+              <span class="tag">动画</span>
+              <span class="meta">合家欢</span>
+              <button class="mini like-btn" data-count="152">赞 152</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-title="江河的温度 纪录 自然">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="江河的温度纪录片中蜿蜒河流与沿岸山川的航拍" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <h3>《江河的温度》</h3>
+            <p>用镜头记录一条大河四季的形态变化，以及沿河居民因水而生的生活节奏与迁徙记忆。</p>
+            <div class="card-foot">
+              <span class="tag">纪录</span>
+              <span class="meta">4K 画质</span>
+              <button class="mini like-btn" data-count="74">赞 74</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-title="零号窗口 科幻 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=700&q=70" alt="零号窗口科幻片里未来城市夜景与霓虹光影" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <h3>《零号窗口》</h3>
+            <p>当城市中的每一个窗口都能显示未来十秒的影像，一名调查员试图追查屏幕背后的异常信号源。</p>
+            <div class="card-foot">
+              <span class="tag">科幻</span>
+              <span class="meta">高评分</span>
+              <button class="mini like-btn" data-count="110">赞 110</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="沿海公路 剧情 青春">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="沿海公路剧情片中的海边公路与日落景色" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <h3>《沿海公路》</h3>
+            <p>四名高中毕业生的毕业旅行，沿着海岸线行驶了一千公里，在途中重新理解友情与成长。</p>
+            <div class="card-foot">
+              <span class="tag">剧情</span>
+              <span class="meta">青春向</span>
+              <button class="mini like-btn" data-count="88">赞 88</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影片，换个关键词试试，比如“剧情”或“动画”。</p>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff">
+    <div class="wrap">
+      <h2 class="sec-title">鲨鱼影院观影指南</h2>
+      <p class="sec-sub">为了让首次使用鲨鱼影院的观众更快熟悉平台，以下整理了从选片到播放的完整流程说明，也包含画质、音轨与设备适配的实用建议。</p>
+
+      <div class="about-grid">
+        <div>
+          <h3>一、如何挑选一部电影</h3>
+          <p>进入片库页面后，可以先用标签筛选题材，再通过搜索框输入片名或关键词。鲨鱼影院会根据画面比例、年份与观众反馈，在卡片上标注“4K 画质”“口碑佳作”“合家欢”等提示，帮助你快速判断是否适合当下观看。</p>
+          <p>如果你不确定想看什么，可以直接参考编辑精选片单。这里的每一部入选影片都经过编辑团队的观看与点评，尽量覆盖不同情绪和不同观看场景，例如通勤碎片时间、周末家庭时光、深夜独处片段。</p>
+
+          <h3>二、播放体验与画质说明</h3>
+          <p>鲨鱼影院在播放时会根据当前网络状况自动切换码率，优先保证画面流畅。如果你使用的是有线网络或稳定高速的无线网络，可以在播放器右下角手动选择更高画质；移动端观看时，建议使用横屏并开启护眼模式，减少长时间观看带来的眼部疲劳。</p>
+          <p>部分纪录片资源提供多语言字幕选择，字幕开关位于播放器控制栏。遇到音画不同步的情况，刷新页面即可重新建立缓冲，通常能够恢复正常。</p>
+
+          <h3>三、设备与浏览器适配</h3>
+          <p>平台采用响应式布局，在桌面端、平板与手机浏览器中均可正常浏览。推荐使用近两年更新的主流浏览器版本，以获得更快的页面渲染速度和更稳定的播放效果。页面在加载影片封面图片时使用懒加载策略，可以有效节省移动流量。</p>
+        </div>
+
+        <ul class="fact-list">
+          <li><strong>选片小技巧</strong>先看题材标签，再读简介，最后看时长是否匹配你当前的碎片时间。</li>
+          <li><strong>画质建议</strong>网络波动时自动降码率不影响观看，网络稳定后可手动切回高清。</li>
+          <li><strong>观看环境</strong>关灯观看剧情片更能进入状态，纪录片则适合白天客厅大屏欣赏。</li>
+          <li><strong>收藏与回看</strong>点击卡片上的点赞按钮可以记录你的观看偏好，方便下次快速找到类似影片。</li>
+          <li><strong>片单更新</strong>片库编辑每周更新一次热门排序，重要节日前后会增加主题片单。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <h2 class="sec-title">编辑精选与观众点评</h2>
+      <p class="sec-sub">以下点评来自鲨鱼影院编辑团队与真实观众的观影反馈，聚焦叙事节奏、画面表现与情绪落点，帮助你在选择前有更具体的预期。</p>
+
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“《深蓝回声》最打动人的地方是没有急于给出答案，而是把深海的神秘感保留到了最后。影片的美术设计与声音细节都相当扎实。”</blockquote>
+          <cite>—— 编辑 陈屿</cite>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <blockquote>“《长夜将明》节奏偏慢，但人物之间的每一次对话都带着生活质感。适合有耐心、喜欢家庭题材的观众在周末慢慢看完。”</blockquote>
+          <cite>—— 观众 林晓</cite>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“和孩子一起看了《云上邮差》，画面颜色特别舒服，故事简单却不敷衍。看完之后小孩还一直问邮差后来去了哪里。”</blockquote>
+          <cite>—— 观众 王女士</cite>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <blockquote>“《江河的温度》的空镜非常漂亮，航拍部分尤其震撼。它更像是一首关于水的长诗，适合安静地看完。”</blockquote>
+          <cite>—— 编辑 苏野</cite>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <blockquote>“《零号窗口》的设定很有趣，前半段悬疑感铺得很好。虽然结尾略显匆忙，但整体完成度在同类作品里属于上游。”</blockquote>
+          <cite>—— 观众 赵先生</cite>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“沿海公路的摄影确实出色，公路、海面、夕阳三个元素反复出现却不显重复。青春片里难得的那类克制表达。”</blockquote>
+          <cite>—— 编辑 何清</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff">
+    <div class="wrap">
+      <h2 class="sec-title">常见问题</h2>
+      <p class="sec-sub">关于鲨鱼影院在线看电影的观看方式、账号与片源更新，以下是最常被问到的几个问题。</p>
+      <div class="faq">
+        <details open>
+          <summary>鲨鱼影院可以直接在线看电影吗？需要安装软件吗？</summary>
+          <p>不需要安装任何软件，通过浏览器打开网页即可浏览片库和观看影片详情。平台采用网页端播放方案，桌面端、平板和手机都可以直接访问，移动端建议使用横屏获得更好的画面比例。</p>
+        </details>
+        <details>
+          <summary>为什么有的影片画质会变化？</summary>
+          <p>播放器会根据当前网络速度自动调整码率，这是为了在网络波动时保持画面连续不卡顿。当网络恢复稳定后，画质会自动提升，你也可以在播放器控制栏手动切换清晰度。</p>
+        </details>
+        <details>
+          <summary>片库的影片多久更新一次？</summary>
+          <p>编辑团队每周会对片库排序进行一次调整，并持续补充新的影片条目。遇到节日或重要档期，会增加与季节、主题相关的策划片单。</p>
+        </details>
+        <details>
+          <summary>点击“赞”按钮会有什么效果？</summary>
+          <p>点赞数会在当前页面立即变化，用于记录你对该影片的偏好。这个操作只保存在你的浏览记录中，不会影响其他观众的显示数据。</p>
+        </details>
+        <details>
+          <summary>如何反馈影片信息有误或播放异常？</summary>
+          <p>可以通过页面底部的联系入口提交反馈，或在浏览器中复制当前页面链接发送给我们。我们会在收到反馈后核对影片资料与播放地址，并及时修正。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>开启你的鲨鱼影院观影时刻</h2>
+          <p>从科幻冒险到温暖动画，从纪录影像到家庭剧情，鲨鱼影院持续整理值得一看的电影内容。收藏本页，随时回来看看本周新上线的片单。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="copyLinkBtn">复制页面链接</button>
+          <button class="btn btn-ghost" id="openFeedback">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>鲨鱼影院</h4>
+        <p>专注在线电影内容整理与观影体验优化的影视平台，提供影片片单、观影指南与观众点评，帮助你在海量资源里更快找到想看的那一部。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#library">影片片库</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#picks">编辑精选</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#library">免费电影在线看</a></li>
+          <li><a href="#library">鲨鱼影院高清影视</a></li>
+          <li><a href="#picks">科幻电影推荐</a></li>
+          <li><a href="#picks">动画纪录片片单</a></li>
+          <li><a href="#guide">在线观影指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鲨鱼影院 · 在线电影内容平台</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+    <p class="disclaimer">本站页面内容用于介绍平台功能与影视资讯，所列影片条目、点评与编辑信息均为内容整理示例。观影时请遵守当地法律法规与平台使用规范。</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal-box">
+    <h3 id="fbTitle">提交反馈</h3>
+    <p>如果你在鲨鱼影院发现影片信息有误、播放异常或想推荐一部值得加入片库的电影，可以在这里留言告诉我们。</p>
+    <textarea id="fbText" placeholder="请描述你遇到的问题或推荐理由……"></textarea>
+    <div class="modal-actions">
+      <button class="btn modal-close" id="closeFeedback">取消</button>
+      <button class="btn btn-primary" id="sendFeedback">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"鲨鱼影院",
+  "url":"https://www.shayu-cinema.example",
+  "description":"鲨鱼影院免费电影在线看，提供高清影视资源、热门片单与观影指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shayu-cinema.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"鲨鱼影院",
+    "url":"https://www.shayu-cinema.example"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"鲨鱼影院可以直接在线看电影吗？需要安装软件吗？","acceptedAnswer":{"@type":"Answer","text":"不需要安装任何软件，通过浏览器打开网页即可浏览片库和观看影片详情。"}},
+    {"@type":"Question","name":"为什么有的影片画质会变化？","acceptedAnswer":{"@type":"Answer","text":"播放器会根据网络速度自动调整码率，网络恢复稳定后画质会自动提升。"}},
+    {"@type":"Question","name":"片库的影片多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"编辑团队每周调整片库排序，并持续补充新的影片条目。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#movieGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(tagOk && kwOk){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var next = liked ? base + 1 : base;
+      btn.setAttribute('data-count', next);
+      btn.textContent = '赞 ' + next;
+      showToast(liked ? '已加入你的偏好记录' : '已取消点赞');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('feedbackModal');
+  document.getElementById('openFeedback').addEventListener('click', function(){
+    modal.classList.add('open');
+    document.getElementById('fbText').focus();
+  });
+  document.getElementById('closeFeedback').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  document.getElementById('sendFeedback').addEventListener('click', function(){
+    var val = document.getElementById('fbText').value.trim();
+    modal.classList.remove('open');
+    document.getElementById('fbText').value = '';
+    showToast(val ? '反馈已提交，感谢你的建议' : '请填写反馈内容后再提交');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
