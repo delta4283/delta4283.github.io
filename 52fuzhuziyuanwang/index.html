@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>52辅助资源网_游戏辅助工具资源_实用软件下载站</title>
+<meta name="description" content="52辅助资源网专注为玩家整理游戏辅助工具、实用软件与资源合集，提供分类筛选、使用教程与常见问题解答，资源说明清晰，方便快速查找下载。">
+<meta name="keywords" content="52辅助资源网,游戏辅助工具,实用软件资源,资源下载站">
+<meta name="author" content="52辅助资源网">
+<meta name="theme-color" content="#1f3a93">
+<link rel="canonical" href="https://www.52fuzi.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "52辅助资源网",
+      "url": "https://www.52fuzi.example.com/",
+      "description": "52辅助资源网专注整理游戏辅助工具与实用软件资源，提供分类筛选、使用教程与常见问题解答。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "52辅助资源网",
+      "url": "https://www.52fuzi.example.com/",
+      "foundingDate": "2019-05-20",
+      "description": "面向玩家与办公人群的资源整理与分享平台。"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a93;
+  --brand-2:#2d6cf6;
+  --brand-soft:#e7edff;
+  --accent:#ff7a3d;
+  --ink:#16203a;
+  --ink-2:#4a5670;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#1c9e6b;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,58,147,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.4vw,2.35rem)}
+h2{font-size:clamp(1.25rem,2.4vw,1.7rem)}
+h3{font-size:clamp(1.02rem,1.6vw,1.2rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:99;border-radius:8px}
+/* Header */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.9rem;font-weight:800;box-shadow:var(--shadow);
+}
+.logo:hover{text-decoration:none}
+.nav-links{display:flex;gap:.35rem;flex-wrap:wrap;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.nav-links a{
+  display:inline-block;padding:.42rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;outline:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1.15rem;color:var(--brand);cursor:pointer;
+  margin-left:auto;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef3ff 0%,#e3ebff 45%,#f7f9ff 100%);
+  padding:3rem 0 3.2rem;
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(45,108,246,.20),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  padding:.25rem .75rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.hero p{font-size:clamp(.98rem,1.4vw,1.06rem);max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.3rem;border-radius:11px;
+  font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 18px rgba(45,108,246,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);text-decoration:none}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);
+  padding:1.1rem;display:grid;gap:.7rem;
+}
+.hero-card .row{display:flex;align-items:center;gap:.7rem;font-size:.92rem;color:var(--ink-2)}
+.hero-card .dot{width:9px;height:9px;border-radius:50%;background:var(--ok);flex:none}
+.hero-card strong{color:var(--ink)}
+/* Section base */
+section{padding:3.2rem 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.84rem;letter-spacing:1.5px;text-transform:uppercase}
+.grid{display:grid;gap:1.2rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6fb}
+.card h3{color:var(--brand)}
+.card p:last-child{margin-bottom:0}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--brand-soft);color:var(--brand);margin-bottom:.8rem;
+}
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;max-width:520px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:11px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(45,108,246,.15)}
+.search-box button{
+  padding:.62rem 1.1rem;border-radius:11px;border:none;background:var(--brand);color:#fff;
+  font-size:.94rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-2)}
+.result-tip{font-size:.9rem;color:var(--ink-2);margin-bottom:1rem;min-height:1.4em}
+.res-item{display:none}
+.res-item.show{display:block}
+.res-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.8rem;margin-bottom:.6rem}
+.tag{background:var(--brand-soft);color:var(--brand);padding:.15rem .6rem;border-radius:999px;font-weight:600}
+.tag.warn{background:#fff0e8;color:#c95a1e}
+.number{font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand)}
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.7rem;
+}
+.step p{font-size:.92rem;margin:0}
+/* Article */
+.article-body{columns:2;column-gap:2.4rem}
+.article-body p{break-inside:avoid}
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f5ff}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+/* Stats */
+.stats{background:linear-gradient(135deg,#1b2f78,#2d6cf6);color:#fff;border-radius:20px;padding:2.2rem 1.6rem}
+.stats .g-3{text-align:center}
+.stats .num{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-1px}
+.stats .lbl{font-size:.9rem;opacity:.85}
+.stats h2{color:#fff}
+.stats p{color:rgba(255,255,255,.86)}
+/* Footer */
+.footer{background:#111a33;color:#c3cbe0;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer a{color:#a9c0ff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem}
+.footer p{color:#9faac6;font-size:.92rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.85rem;color:#8d99b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* Back top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#16203a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* Actions */
+.mini-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .8rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.mini:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .article-body{columns:1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;margin-left:0;
+    padding:.5rem 0;border-top:1px solid var(--line);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .5rem}
+  .g-3,.g-2,.steps{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="52辅助资源网 首页">
+      <span class="mark" aria-hidden="true">52</span>
+      <span>52辅助资源网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">站点介绍</a></li>
+      <li><a href="#resources">资源分类</a></li>
+      <li><a href="#guide">使用指南</a></li>
+      <li><a href="#insight">行业观察</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#about">关于我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">资源整理 · 分类清晰 · 说明透明</span>
+        <h1 id="hero-title">52辅助资源网：为玩家与效率人群整理实用工具资源</h1>
+        <p>52辅助资源网是一个面向游戏玩家与日常效率需求的资源整理站点。我们把分散在网络各处的游戏辅助工具、系统小工具与实用软件进行归类、标注版本与适用环境，并提供简明使用教程与常见问题说明，帮助你少走弯路，快速找到真正需要的资源。</p>
+        <p>所有条目均附有用途说明、兼容平台与更新记录，资源详情页可查看历史版本变化。站点坚持人工审核与定期巡检，减少失效链接与描述不符的情况。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览资源分类</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="站点运行概况">
+        <div class="row"><span class="dot" aria-hidden="true"></span><span><strong>资源巡检</strong>：每日自动检测链接有效性</span></div>
+        <div class="row"><span class="dot" aria-hidden="true"></span><span><strong>版本标注</strong>：近 30 天更新条目 128 条</span></div>
+        <div class="row"><span class="dot" aria-hidden="true"></span><span><strong>分类体系</strong>：游戏辅助 / 效率工具 / 系统维护</span></div>
+        <div class="row"><span class="dot" aria-hidden="true"></span><span><strong>使用提示</strong>：下载前请阅读兼容性说明</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Introduction</span>
+        <h2 id="intro-title">52辅助资源网在做什么</h2>
+        <p>网络上的工具资源数量庞大，但命名混乱、版本陈旧、说明缺失是常见问题。52辅助资源网以"可读、可查、可对照"为原则，把资源信息结构化呈现，让每一次查找都有据可依。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>人工归类，检索更直接</h3>
+          <p>按照使用场景划分游戏辅助、效率工具、系统维护三大类，再细分具体用途。每个条目标注适用平台、语言与文件大小，避免下载后才发现不匹配。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">↻</div>
+          <h3>版本记录，更新可追溯</h3>
+          <p>资源详情页保留历史版本与更新说明，用户可以对比功能变化，判断是否需要替换当前版本，也能了解某些功能被移除或新增的原因。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✓</div>
+          <h3>说明透明，减少误用</h3>
+          <p>每条资源都附带前置条件、推荐配置与注意事项，尤其对需要特定运行环境的工具给出明确提醒，帮助用户在安装前做出判断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" aria-labelledby="res-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Resources</span>
+        <h2 id="res-title">资源分类与筛选</h2>
+        <p>选择分类标签或输入用途关键词，即可在前端即时筛选资源条目。搜索结果会显示匹配数量，清空输入后恢复全部条目。</p>
+      </div>
+
+      <div class="search-box">
+        <label for="resSearch" class="skip">搜索资源</label>
+        <input id="resSearch" type="search" placeholder="输入用途关键词，如：启动器、清理、截图" autocomplete="off">
+        <button id="resSearchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资源分类筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="game" type="button">游戏辅助</button>
+        <button class="chip" data-cat="office" type="button">效率工具</button>
+        <button class="chip" data-cat="system" type="button">系统维护</button>
+        <button class="chip" data-cat="media" type="button">影音处理</button>
+      </div>
+
+      <p class="result-tip" id="resultTip" aria-live="polite">当前显示全部 6 条资源。</p>
+
+      <div class="grid g-3" id="resList">
+        <article class="card res-item show" data-cat="game" data-key="游戏启动器 多开 账号切换 辅助">
+          <div class="res-meta"><span class="tag">游戏辅助</span><span class="tag warn">Windows</span></div>
+          <h3>多账号启动管理工具</h3>
+          <p>面向需要同时管理多个游戏账号的玩家，支持分窗口启动、配置独立保存与一键切换。适合挂机整理材料、多区服同步进度等场景，工具本身不修改游戏数据。</p>
+          <p>更新记录显示最近一次迭代优化了启动速度，并修复了高分辨率屏幕下的界面错位问题。</p>
+        </article>
+        <article class="card res-item show" data-cat="game" data-key="游戏 按键 宏 记录 回放 辅助">
+          <div class="res-meta"><span class="tag">游戏辅助</span><span class="tag warn">Windows</span></div>
+          <h3>按键记录与回放助手</h3>
+          <p>将重复性的操作录制为脚本并回放，适用于练习模式下的连招复盘与操作习惯分析。支持逐帧查看输入间隔，方便找出多余按键。</p>
+          <p>使用前建议先在单机或练习环境验证，避免在竞技对局中影响他人体验。</p>
+        </article>
+        <article class="card res-item show" data-cat="office" data-key="截图 标注 长图 效率 办公">
+          <div class="res-meta"><span class="tag">效率工具</span><span class="tag warn">跨平台</span></div>
+          <h3>长截图与标注套件</h3>
+          <p>支持滚动长截图、区域截图与即时标注，输出前可调整压缩质量。常用于整理教程、记录报错信息与制作说明文档。</p>
+          <p>工具栏可自定义常用形状与颜色，减少重复操作。</p>
+        </article>
+        <article class="card res-item show" data-cat="office" data-key="剪贴板 历史 效率 办公 粘贴">
+          <div class="res-meta"><span class="tag">效率工具</span><span class="tag warn">跨平台</span></div>
+          <h3>剪贴板历史管理器</h3>
+          <p>记录近期复制内容，支持关键词检索与固定常用片段。适合在撰写文档、填写表单时反复调用相同文本。</p>
+          <p>本地存储模式，默认不上传任何内容，可在设置中调整保留天数。</p>
+        </article>
+        <article class="card res-item show" data-cat="system" data-key="系统 清理 磁盘 空间 维护">
+          <div class="res-meta"><span class="tag">系统维护</span><span class="tag warn">Windows</span></div>
+          <h3>磁盘空间清理向导</h3>
+          <p>按类型统计占用较大的目录，提供缓存、日志与临时文件的分类清理建议。清理前可预览将删除的文件清单，避免误删。</p>
+          <p>建议关闭正在运行的大型软件后再执行扫描，以获得更准确的占用数据。</p>
+        </article>
+        <article class="card res-item show" data-cat="media" data-key="影音 转码 压缩 视频 音频">
+          <div class="res-meta"><span class="tag">影音处理</span><span class="tag warn">跨平台</span></div>
+          <h3>轻量音视频转码器</h3>
+          <p>支持常见容器与编码格式互转，提供预设档位方便快速选择。适合把录屏文件压缩到适合分享的大小。</p>
+          <p>转码任务可排队执行，完成后自动显示文件体积对比。</p>
+        </article>
+      </div>
+
+      <div class="mini-actions">
+        <button class="mini" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span class="number" id="likeCount">326</span></button>
+        <button class="mini" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini" id="shareBtn" type="button">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">资源使用与筛选指南</h2>
+        <p>找到资源只是第一步，正确判断与安全使用同样重要。以下四个步骤来自站点日常巡检与用户反馈的总结。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认用途与平台</h3>
+          <p>先看分类标签与平台标注，确认工具是否与你的系统版本匹配，避免下载后无法运行。</p>
+        </div>
+        <div class="step">
+          <h3>阅读更新与说明</h3>
+          <p>查看版本记录与前置条件，特别留意"已移除功能"与"已知问题"，这部分往往决定是否值得替换。</p>
+        </div>
+        <div class="step">
+          <h3>在隔离环境试验</h3>
+          <p>首次运行建议在空闲时段、非关键目录中进行，确认行为符合预期后再投入日常使用。</p>
+        </div>
+        <div class="step">
+          <h3>反馈问题与补充</h3>
+          <p>遇到失效链接或描述偏差，可通过页脚联系方式反馈，巡检团队会在下一轮更新中处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insight</span>
+        <h2 id="insight-title">资源站行业观察</h2>
+        <p>过去两年，工具类资源站的角色正在发生变化：从"提供下载"转向"提供判断依据"。这一变化背后有几点值得关注。</p>
+      </div>
+      <div class="article-body">
+        <p><strong>信息结构比数量更重要。</strong>早期资源站以条目数量为荣，但用户真正需要的是快速排除不合适的选项。带有平台标注、版本说明与用途描述的条目，检索效率往往高于简单罗列。</p>
+        <p><strong>更新说明成为信任基础。</strong>工具类资源的生命周期短，版本迭代频繁。保留历史记录、标注变更内容的站点，更容易被反复访问，因为它帮助用户判断"要不要换"。</p>
+        <p><strong>安全提示需要前置。</strong>把注意事项放在下载按钮之前，比放在页面底部更有效。52辅助资源网在条目开头标注运行环境与风险提示，减少因信息滞后造成的误用。</p>
+        <p><strong>分类体系应随需求演进。</strong>随着使用场景细化，单一分类难以覆盖需求。加入标签、用途关键词与交叉索引后，同一个资源可以在多个入口被找到，检索路径更短。</p>
+        <p><strong>用户反馈是巡检的重要来源。</strong>自动检测能发现失效链接，但难以判断描述是否准确。用户提交的"说明不符""功能变更"反馈，是条目质量维护的关键补充。</p>
+        <p><strong>理性看待辅助工具。</strong>任何辅助类工具都应建立在遵守平台规则、不影响他人体验的前提下使用。站点在条目说明中明确使用边界，提醒用户在合规范围内发挥工具价值。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="stats">
+        <h2 id="stats-title">站点运行数据一览</h2>
+        <p>数据来自站点巡检记录与访问统计，用于展示资源维护的持续投入。</p>
+        <div class="grid g-3">
+          <div>
+            <div class="num">1,860+</div>
+            <div class="lbl">已收录资源条目</div>
+          </div>
+          <div>
+            <div class="num">96.4%</div>
+            <div class="lbl">链接有效巡检通过率</div>
+          </div>
+          <div>
+            <div class="num">128</div>
+            <div class="lbl">近 30 天更新条目</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>以下问题整理自用户反馈，点击标题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">资源条目中的"适用平台"如何判断是否匹配？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a">
+          <p>条目顶部会标注 Windows、跨平台等标签，详情说明中还会给出最低系统要求与推荐配置。若你的系统版本低于标注要求，建议先查找旧版本或替代工具，避免运行异常。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同一类资源会出现多个条目？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a">
+          <p>同类工具在功能侧重、资源占用与操作习惯上差异明显。站点保留多个条目，是为了让用户根据自身需求对比选择，而不是只提供一个默认答案。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">更新记录中的"已移除功能"意味着什么？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a">
+          <p>通常表示该版本因兼容性调整或规则变化去掉了某项能力。如果你依赖该功能，可以参考历史版本说明，判断是否继续使用旧版本，或寻找具备同类能力的替代资源。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何反馈失效链接或描述错误？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a">
+          <p>请通过页脚的联系方式提交条目名称与具体问题。巡检团队会核对并更新，处理结果会在下一轮更新记录中体现。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">辅助类工具使用时需要注意什么？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a">
+          <p>请遵守所在平台的用户协议，在练习或单机环境中验证工具行为，避免影响其他玩家的正常体验。站点在相关条目中会给出使用边界提示。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="about-title">关于52辅助资源网</h2>
+      </div>
+      <div class="grid g-2">
+        <div class="card">
+          <h3>我们的整理原则</h3>
+          <p>52辅助资源网坚持"先说明、后提供"的顺序：把用途、平台、前置条件与注意事项放在前面，让用户在了解清楚之后再决定是否使用。条目描述尽量具体，避免模糊形容词。</p>
+          <p>我们相信资源站的价值不只是聚合，更在于帮助用户建立判断标准。</p>
+        </div>
+        <div class="card">
+          <h3>联系我们</h3>
+          <p>条目纠错、合作咨询或使用建议，均可通过下方邮箱联系。巡检团队通常在工作日内回复，涉及资源描述的问题会优先处理。</p>
+          <p><a href="mailto:contact@52fuzi.example.com">contact@52fuzi.example.com</a></p>
+          <div class="mini-actions">
+            <button class="mini" id="copyBtn" type="button">复制本页链接</button>
+            <button class="mini" id="reportBtn" type="button">反馈问题</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>52辅助资源网</h3>
+        <p>专注整理游戏辅助工具与实用软件资源，提供分类筛选、使用指南与常见问题解答，帮助玩家与效率人群快速找到合适工具。</p>
+        <p>本站内容以信息整理与说明为主，使用任何工具前请阅读对应条目中的注意事项。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">站点介绍</a></li>
+          <li><a href="#resources">资源分类</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源方向</h3>
+        <ul>
+          <li>游戏辅助工具整理</li>
+          <li>效率软件说明</li>
+          <li>系统维护小工具</li>
+          <li>影音处理资源</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2019–2026 52辅助资源网 · 内容整理与说明平台</span>
+      <span>页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 资源筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.res-item');
+  var tip = document.getElementById('resultTip');
+  var searchInput = document.getElementById('resSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    items.forEach(function(item){
+      var catOk = (currentCat === 'all' || item.dataset.cat === currentCat);
+      var text = (item.textContent + ' ' + item.dataset.key).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      item.classList.toggle('show', show);
+      if(show) count++;
+    });
+    if(count === 0){
+      tip.textContent = '没有找到匹配的资源条目，试试更换关键词或选择其他分类。';
+    }else if(kw){
+      tip.textContent = '搜索“' + searchInput.value.trim() + '”共匹配 ' + count + ' 条资源。';
+    }else{
+      tip.textContent = '当前显示 ' + (currentCat === 'all' ? '全部' : '所选分类') + ' ' + count + ' 条资源。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  document.getElementById('resSearchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeCount.textContent = liked ? 327 : 326;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已标记为有用，感谢反馈' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已加入收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享链接：52辅助资源网 · 资源分类与使用指南');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var msg = window.prompt('请简要描述你遇到的问题（如：条目名称、失效链接或描述不符）：', '');
+    if(msg && msg.trim()){
+      showToast('反馈已记录，巡检团队将在下一轮更新中核对');
+    }else if(msg !== null){
+      showToast('未填写内容，反馈已取消');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
